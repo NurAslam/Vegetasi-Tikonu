@@ -2,8 +2,8 @@
   "2015": {
     "sensor": "Landsat 8 (9 scene)",
     "scenes": 9,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/0a93ae712bf7bc7a1afecea41de88417-5cc14fb91c9fea42277f8db09d81b16a/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/98eb032dd26c5d26d13731dfb9f4e437-886a922ec5d63a6c5c6a8b2083245050/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/bc5008e2732775aab4a236d64f23ab19-18184a4e556d04f7d2c69581de13badc/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/52c1da64527ba56a0eb2e3412ef20f7a-89fa3bd693b03a7a263ec8a21e0fb6c4/tiles/{z}/{x}/{y}",
     "veg_percent": 99.93,
     "classes": {
       "non_veg": {
@@ -27,8 +27,8 @@
   "2016": {
     "sensor": "Sentinel-2 (1 scene)",
     "scenes": 1,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/ddd393730116b7b81b1aef8d012c1f95-379badced793a84b025147e4ae5d44d8/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/845b3c98fcd547285f5b52d65bc4b5f2-784d02295b51717b0c1d7b25b10cd1ab/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/34380272ba9cb52f54a03d6aea96f424-6c7c3bd09042453545411214fb2efdae/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/02ad58f7bf2ada24c751824366be96f5-1cc13981b40ddd34ac11c26fab9ec53a/tiles/{z}/{x}/{y}",
     "veg_percent": 84.51,
     "classes": {
       "non_veg": {
@@ -52,8 +52,8 @@
   "2017": {
     "sensor": "Sentinel-2 (1 scene)",
     "scenes": 1,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/8a985bff00e95b5f9c485ba846b2e4e2-4840c930774be6ab49d5dc864e5ec7a2/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/74a0fc8d07745f5a4334b75ceaec06b4-99335423f911c997b8ca3820b31b4c90/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/408ca7101601276f1471f371e887b0c9-d966feafc140ec4b8bb9df81abc73bca/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/5c9c1ffc9d2cd4565db5f64e247a2084-d2e73819144415334a59d3c5c17dc335/tiles/{z}/{x}/{y}",
     "veg_percent": 99.96,
     "classes": {
       "non_veg": {
@@ -77,8 +77,8 @@
   "2018": {
     "sensor": "Landsat 8 (8 scene)",
     "scenes": 8,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/a3b8b58495d11d7f49e7e27624814195-2dde16f823fdefaa948ef9c6337cf642/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/485bb81c712e71aca0719fd4814dc0ed-ef4c33d5c490fc48f75174691260ba96/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/b6f08c1d936537e510b22144990e8e17-7b3adb21b7408a8701f6d0e86a09526e/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/ba20bcb9de630c96413fbe27c3e822ea-f11ff92a45980fdbdf73f3ef316c97ec/tiles/{z}/{x}/{y}",
     "veg_percent": 99.29,
     "classes": {
       "non_veg": {
@@ -102,8 +102,8 @@
   "2019": {
     "sensor": "Sentinel-2 (24 scene)",
     "scenes": 24,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/aed22fe778d5343c9425c4bf4bb03bd4-b7c5324b4731db66d88e3e2d5345d956/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/16ed955eda7377258685220348cfd018-0f1f86d513cc36ba8b42aa6cf9ac6dd0/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/7139a0a68a431f76816b12be7d7a1074-87e14cca982c5d1109c690fc3a6eff95/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/ec439c85a849dccf4d30857c96089057-eb611bd0185d2aec25bc69290d58eeab/tiles/{z}/{x}/{y}",
     "veg_percent": 99.85,
     "classes": {
       "non_veg": {
@@ -127,8 +127,8 @@
   "2020": {
     "sensor": "Sentinel-2 (21 scene)",
     "scenes": 21,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/d39d5bc9d8fae8e1638932db0ec438a5-ee6e70341d2dfa91a345afee3c5e90d3/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/5b4ab3ecdb091a9bd16eeeb2a56d3f1e-80c4591b6638d2895d739e3845481a80/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/9d009d63e8c2bc8b5d5eb739ef5c046d-481c3af4e40db4c3b2b5c9665d6b9a5f/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/a0bb3c430217279b73bd3880cce3a24c-f815437d6935e505c0ccc4ac384fe09d/tiles/{z}/{x}/{y}",
     "veg_percent": 99.93,
     "classes": {
       "non_veg": {
@@ -152,8 +152,8 @@
   "2021": {
     "sensor": "Sentinel-2 (14 scene)",
     "scenes": 14,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/85c5d1523a06aca64a839f8a6a81b52d-cd17461ac12b0953342fe73b89686158/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/c915945301763699be31c1176328f59d-ed41375843e96e5f476f41073d388c87/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/2aad4e835ccc66429022c11b8c745d72-083195378779ca1e3ad223e08a57e24e/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/534870ad63393e3c78c22b5156f1b907-fbc88fe782976b1df63eae4f9546ff1a/tiles/{z}/{x}/{y}",
     "veg_percent": 98.79,
     "classes": {
       "non_veg": {
@@ -177,8 +177,8 @@
   "2022": {
     "sensor": "Sentinel-2 (14 scene)",
     "scenes": 14,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/9de65b43f84d5efb02063f511a27eb8a-5d9821d7ebdb66015f3a806ced90c483/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/1d14981b3d9902ed3efd74028ea01fea-2bf7f2b156f11dc4378872c37b2da784/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/f58fde99ff5faa00c92d25ff9e867336-5ea241d159164acc47d35922c67c21c7/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/ec76b6455c499d2052e1790c266ae7e3-56cdab88baf016c75952ce1db2bd3083/tiles/{z}/{x}/{y}",
     "veg_percent": 99.95,
     "classes": {
       "non_veg": {
@@ -202,8 +202,8 @@
   "2023": {
     "sensor": "Sentinel-2 (10 scene)",
     "scenes": 10,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/f5717f3d0efed9b8f911d61e15dd66f0-d4317d5f70eb42f707549fc57140c159/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/11db5d89bb6f1225761cf3d43e225057-22d7a9e98b5972f1d83e88ca5821556c/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/82e0ca4bee8ef1e6e72f5cc3b9ff369a-9ef68d66b47e9a8d059630c2e245c27b/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/0f750674e86c0e44fbfb76fdb8edf424-cf584baf171fbe0147ed0fa91f94f7b6/tiles/{z}/{x}/{y}",
     "veg_percent": 99.88,
     "classes": {
       "non_veg": {
@@ -227,8 +227,8 @@
   "2024": {
     "sensor": "Sentinel-2 (7 scene)",
     "scenes": 7,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/7331318451d006294562695cabf20bde-9c84f192f63ef77ea6026de4b6ca5de1/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/a436b489fec69bb3e6db3a60674fb782-c1b899143a44d607161785ce1ffed416/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/374bc0f8865d87a024ee1dc59e2d995b-9b5b558bfa5fbb4da194331960564eb3/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/fa6ebafbad7d5bece8140482d5d75c5c-306340f15f8f4af5fa2c6d67844d802a/tiles/{z}/{x}/{y}",
     "veg_percent": 99.05,
     "classes": {
       "non_veg": {
@@ -252,8 +252,8 @@
   "2025": {
     "sensor": "Sentinel-2 (15 scene)",
     "scenes": 15,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/b81a53fb612561afbdf0264e20b1e587-5a7e7df64478b2041f8942c95978c878/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/909806e24a985b9585883e063baeb231-a727f2c27bd33c7dd8279b1cb2af0370/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/635b16e11f86af6770a7b66fcac0425d-1d0dc18153abdf1c2b3b6477639e4c94/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/ae215376a9ab97bad49ab63277437e23-6a15bfa0f26afccca5fc236756ecf634/tiles/{z}/{x}/{y}",
     "veg_percent": 98.84,
     "classes": {
       "non_veg": {
@@ -277,8 +277,8 @@
   "2026": {
     "sensor": "Sentinel-2 (25 scene)",
     "scenes": 25,
-    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/8b774296b398790d7badc89d08323b15-24c20724ee457fc257e05a9260956688/tiles/{z}/{x}/{y}",
-    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/d96de25e292634c5e6e6e90f6816c067-1a99ab6221c85c086eb23d1e98624cec/tiles/{z}/{x}/{y}",
+    "tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/81a343faff2e0ed1e712c6302aef4a60-c613f8225df3bc326ddb81a8af270452/tiles/{z}/{x}/{y}",
+    "cls_tile_url": "https://earthengine.googleapis.com/v1/projects/testing-460608/maps/9e5cb93a7af4b048b8e38fa245780400-7930bfe34ea619e88a478fa84591005f/tiles/{z}/{x}/{y}",
     "veg_percent": 99.51,
     "classes": {
       "non_veg": {
